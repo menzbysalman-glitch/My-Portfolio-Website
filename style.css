@@ -120,3 +120,40 @@ footer {
     padding: 20px;
     color: #94a3b8;
 }
+/* Theme Toggle Button */
+
+#themeToggle {
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Light Theme */
+
+body.light-theme {
+    background: #f1f5f9;
+    color: #0f172a;
+}
+
+body.light-theme header,
+body.light-theme footer {
+    background: #e2e8f0;
+}
+
+body.light-theme nav ul li a {
+    color: #0f172a;
+}
+
+body.light-theme .section p {
+    color: #334155;
+}
+
+body.light-theme .skill,
+body.light-theme .project-card {
+    background: #ffffff;
+    color: #0f172a;
+}
